@@ -75,6 +75,45 @@ The LLM dynamically selects tools based on the investigation context. Determinis
 
 The agent operates within a bounded tool-calling loop to prevent uncontrolled execution.
 
+## Demo & Execution Walkthrough
+
+The following screenshots demonstrate VERITY's investigation workflow, agent tool execution, evidence generation, API architecture, and controlled synthetic ERP execution.
+
+### 1. Investigation Dashboard
+
+Overview of procurement invoices, detected exceptions, completed investigations, and pending reviews.
+
+![VERITY Dashboard](screenshots/dashboard.png)
+
+### 2. Autonomous Agent Tool Execution
+
+The agent dynamically selects and executes procurement tools, validating invoice details and gathering supporting evidence.
+
+![Agent Tool Execution Trace](screenshots/tool-execution.png)
+
+### 3. Investigation Findings & Evidence
+
+Example investigation identifying an incomplete goods receipt discrepancy between invoiced and received quantities.
+
+![Investigation Findings](screenshots/findings.png)
+
+### 4. Backend API Documentation
+
+FastAPI endpoints supporting investigation creation, retrieval, and human approval workflows.
+
+![Investigation API](screenshots/api-investigation.png)
+
+Execution planning and human-controlled execution review endpoints.
+
+![Execution API](screenshots/api-execution.png)
+
+### 5. Synthetic ERP Execution Preview
+
+An approved execution-review request produces a successful dry-run preview through the synthetic ERP connector.
+
+![Execution Preview](screenshots/execution-preview.png)
+
+
 ## Procurement Investigation Tools
 
 VERITY provides the following tools:
