@@ -83,36 +83,35 @@ The following screenshots demonstrate VERITY's investigation workflow, agent too
 
 Overview of procurement invoices, detected exceptions, completed investigations, and pending reviews.
 
-![VERITY Dashboard](screenshots/dashboard.png)
+![VERITY Dashboard](./screenshots/dashboard.png)
 
 ### 2. Autonomous Agent Tool Execution
 
 The agent dynamically selects and executes procurement tools, validating invoice details and gathering supporting evidence.
 
-![Agent Tool Execution Trace](screenshots/tool-execution.png)
+![Agent Tool Execution Trace](./screenshots/tool-execution.png)
 
 ### 3. Investigation Findings & Evidence
 
 Example investigation identifying an incomplete goods receipt discrepancy between invoiced and received quantities.
 
-![Investigation Findings](screenshots/findings.png)
+![Investigation Findings](./screenshots/findings.png)
 
 ### 4. Backend API Documentation
 
 FastAPI endpoints supporting investigation creation, retrieval, and human approval workflows.
 
-![Investigation API](screenshots/api-investigation.png)
+![Investigation API](./screenshots/api-investigation.png)
 
 Execution planning and human-controlled execution review endpoints.
 
-![Execution API](screenshots/api-execution.png)
+![Execution API](./screenshots/api-execution.png)
 
 ### 5. Synthetic ERP Execution Preview
 
 An approved execution-review request produces a successful dry-run preview through the synthetic ERP connector.
 
-![Execution Preview](screenshots/execution-preview.png)
-
+![Execution Preview](./screenshots/execution-preview.png)
 
 ## Procurement Investigation Tools
 
@@ -219,8 +218,8 @@ A Groq API key is not required to run the automated test suite.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/VERITY.git
-cd VERITY
+git clone https://github.com/udaisaikiran01/Verity.git
+cd Verity
 ```
 
 Create a virtual environment:
